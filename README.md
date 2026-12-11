@@ -92,11 +92,13 @@ Right/wrong counter that saves progress per practice paper while studying for Se
 Latest from my **[Medium](https://medium.com/@rkraksha)**:
 
 <!-- BLOG-POST-LIST:START -->
-- [I Built a Score Tracker to Study Smarter for CompTIA Security+](https://meetcyber.net/i-built-a-score-tracker-to-study-smarter-for-comptia-security-d24f683987ab?source=rss-05661f318358------2)
-- [I Built a Phishing Detector That Runs Entirely in Your Browser — Here’s How It Works](https://medium.com/write-a-catalyst/i-built-a-phishing-detector-that-runs-entirely-in-your-browser-heres-how-it-works-7cc501eab23f?source=rss-05661f318358------2)
-- [Symmetric vs. Asymmetric Cryptography: How the Internet Uses Both](https://meetcyber.net/symmetric-vs-asymmetric-cryptography-how-the-internet-uses-both-486c0fc822f4?source=rss-05661f318358------2)
-- [Why Prime Numbers Are the Invisible Guardians of the Internet](https://meetcyber.net/why-prime-numbers-are-the-invisible-guardians-of-the-internet-4ddc0ff861e6?source=rss-05661f318358------2)
-- [Startup Breakdown: Can Muse Bio Build a Scalable Stem Cell Platform from Menstrual Blood?](https://medium.com/write-a-catalyst/startup-breakdown-can-muse-bio-build-a-scalable-stem-cell-platform-from-menstrual-blood-e5686762c3b1?source=rss-05661f318358------2)
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://meetcyber.net/i-built-a-score-tracker-to-study-smarter-for-comptia-security-d24f683987ab"><img src="https://cdn-images-1.medium.com/max/1024/1*RUKGY1p1eDH3DaaP03sE9A.jpeg" width="100%" alt="I Built a Score Tracker to Study Smarter for CompTIA Security+"/><br/><b>I Built a Score Tracker to Study Smarter for CompTIA Security+</b></a></td>
+<td width="33%" align="center" valign="top"><a href="https://medium.com/write-a-catalyst/i-built-a-phishing-detector-that-runs-entirely-in-your-browser-heres-how-it-works-7cc501eab23f"><img src="https://cdn-images-1.medium.com/max/1024/1*gW4wVpOV4WPaUpvHSepbiQ.jpeg" width="100%" alt="I Built a Phishing Detector That Runs Entirely in Your Browser — Here’s How It Works"/><br/><b>I Built a Phishing Detector That Runs Entirely in Your Browser — Here’s How It Works</b></a></td>
+<td width="33%" align="center" valign="top"><a href="https://meetcyber.net/symmetric-vs-asymmetric-cryptography-how-the-internet-uses-both-486c0fc822f4"><img src="https://cdn-images-1.medium.com/max/1024/1*JHXJZD0mJCSjbNAT433qWg.png" width="100%" alt="Symmetric vs. Asymmetric Cryptography: How the Internet Uses Both"/><br/><b>Symmetric vs. Asymmetric Cryptography: How the Internet Uses Both</b></a></td>
+</tr>
+</table>
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
