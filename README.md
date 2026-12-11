@@ -1,18 +1,110 @@
-# Hi, I'm Rakshitha 👋
+<div align="center">
 
-Cybersecurity graduate based in Bengaluru, focused on **GRC, SOC and network security**.
-I hold the Google Cybersecurity Professional Certificate and I'm preparing for CompTIA Security+.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Rakshitha%20D%20H&fontSize=52&fontColor=ffffff&fontAlignY=40&color=0:0d1117,55:7f1d1d,100:e11d48&desc=Cybersecurity%20%7C%20GRC%20%7C%20SOC%20%7C%20Network%20Security&descSize=18&descAlignY=62" width="100%" alt="header"/>
 
-## What I'm working on
-- 🛡️ **PhishShield**: real-time phishing detection browser extension (Chrome + Firefox)
-- 🔍 **VulnLens**: AI-assisted explainer for common web vulnerabilities (SQLi, XSS, IDOR)
-- 📊 **Security+ Score Tracker**: progress tracker for practice papers
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=E11D48&center=true&vCenter=true&width=640&lines=Securing+systems%2C+one+framework+at+a+time;Aspiring+GRC+%26+Security+Analyst;Google+Cybersecurity+Certified;Preparing+for+CompTIA+Security%2B+SY0-701" alt="typing intro" />
+</a>
 
-## Skills
-Cybersecurity · NIST frameworks · Incident response concepts · Network security · Linux · Python
+<br/>
 
-## Writing
-I write about cybersecurity and networking on [Medium](https://medium.com/@rkraksha).
+<a href="https://linkedin.com/in/rakshithadh"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=e11d48" /></a>
+<a href="https://medium.com/@rkraksha"><img src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=e11d48" /></a>
+<a href="mailto:rkraksh001@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=e11d48" /></a>
 
-## Connect
-[LinkedIn](https://linkedin.com/in/rakshithadh) · [Medium](https://medium.com/@rkraksha) · rkraksh001@gmail.com
+</div>
+
+<br/>
+
+```bash
+rakshitha@bengaluru:~$ whoami
+> CSE graduate (2025) turning into a security professional
+
+rakshitha@bengaluru:~$ cat focus.txt
+> GRC, risk and compliance
+> SOC and incident response concepts
+> Network security
+
+rakshitha@bengaluru:~$ cat status.txt
+> Google Cybersecurity Professional Certificate: done
+> CompTIA Security+ (SY0-701): in progress
+> Open to opportunities in cybersecurity and GRC
+```
+
+<br/>
+
+## `> projects`
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🛡️ PhishShield
+Real-time phishing detection browser extension. Scans pages as you browse and warns you before you enter a password. Analysis happens locally.
+
+`JavaScript` `Chrome` `Firefox`
+
+[**View repo →**](https://github.com/rakshitha-doddamane/real-time-phishshield)
+
+</td>
+<td width="33%" valign="top">
+
+### 🔍 VulnLens
+AI-assisted web vulnerability explainer. Breaks down SQLi, XSS and IDOR in plain language.
+
+`Node.js` `Express` `Gemini API`
+
+[**View repo →**](https://github.com/rakshitha-doddamane/VulnLens)
+
+</td>
+<td width="33%" valign="top">
+
+### 📊 Security+ Score Tracker
+Right/wrong counter that saves progress per practice paper while studying for Security+.
+
+`HTML` `CSS` `JavaScript`
+
+[**View repo →**](https://github.com/rakshitha-doddamane/Security-Score-Tracker)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## `> toolkit`
+
+<div align="center">
+
+![NIST](https://img.shields.io/badge/NIST_Frameworks-0d1117?style=for-the-badge&logoColor=e11d48&labelColor=e11d48)
+![Incident Response](https://img.shields.io/badge/Incident_Response-0d1117?style=for-the-badge&labelColor=e11d48)
+![Network Security](https://img.shields.io/badge/Network_Security-0d1117?style=for-the-badge&labelColor=e11d48)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=e11d48&labelColor=e11d48)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=e11d48&labelColor=e11d48)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=e11d48&labelColor=e11d48)
+
+</div>
+
+<br/>
+
+## `> writing`
+
+I publish articles on cybersecurity and networking on **[Medium](https://medium.com/@rkraksha)**, breaking down concepts the way I wish someone had explained them to me.
+
+<br/>
+
+## `> background`
+
+- 🎓 B.E. Computer Science & Engineering, K.S. Institute of Technology (CGPA 8.5)
+- 📄 Co-authored a research paper published in IJCRT, presented at Kidwai Memorial Institute of Oncology
+- 🧪 Interned at NIMHANS (Biomedical Department) and Cranes Varsity (IoT)
+
+<br/>
+
+<div align="center">
+
+*"Security is not a product, but a process."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:e11d48,50:7f1d1d,100:0d1117" width="100%" alt="footer"/>
+
+</div>
