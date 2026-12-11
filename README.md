@@ -93,12 +93,6 @@ I publish articles on cybersecurity and networking on **[Medium](https://medium.
 
 <br/>
 
-## `> background`
-
-- 🎓 B.E. Computer Science & Engineering, K.S. Institute of Technology (CGPA 8.5)
-- 📄 Co-authored a research paper published in IJCRT, presented at Kidwai Memorial Institute of Oncology
-- 🧪 Interned at NIMHANS (Biomedical Department) and Cranes Varsity (IoT)
-
 <br/>
 
 <div align="center">
