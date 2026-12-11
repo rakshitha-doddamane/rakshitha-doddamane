@@ -107,7 +107,7 @@ Latest from my **[Medium](https://medium.com/@rkraksha)**:
 
 - 🎓 B.E. Computer Science & Engineering, K.S. Institute of Technology (CGPA 8.5)
 - 📄 Co-authored a research paper published in IJCRT, presented at Kidwai Memorial Institute of Oncology
-- 🧪 Interned at NIMHANS (Biomedical Department) and Cranes Varsity (IoT)
+- 🧪 Worked as Research Intern and Iot Intern
 
 <br/>
 
