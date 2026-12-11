@@ -2,8 +2,8 @@ name: Latest Medium posts
 
 on:
   schedule:
-    - cron: '0 */12 * * *'   # runs every 12 hours
-  workflow_dispatch:          # lets you run it manually
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,6 +12,7 @@ jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://medium.com/feed/@rkraksha"
