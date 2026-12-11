@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Rakshitha 👋
 
-<!--
-**rakshitha-doddamane/rakshitha-doddamane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity graduate based in Bengaluru, focused on **GRC, SOC and network security**.
+I hold the Google Cybersecurity Professional Certificate and I'm preparing for CompTIA Security+.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🛡️ **PhishShield**: real-time phishing detection browser extension (Chrome + Firefox)
+- 🔍 **VulnLens**: AI-assisted explainer for common web vulnerabilities (SQLi, XSS, IDOR)
+- 📊 **Security+ Score Tracker**: progress tracker for practice papers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Cybersecurity · NIST frameworks · Incident response concepts · Network security · Linux · Python
+
+## Writing
+I write about cybersecurity and networking on [Medium](https://medium.com/@rkraksha).
+
+## Connect
+[LinkedIn](https://linkedin.com/in/rakshithadh) · [Medium](https://medium.com/@rkraksha) · rkraksh001@gmail.com
