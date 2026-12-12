@@ -6,6 +6,7 @@
 Securing systems, one framework at a time — Aspiring GRC & Security Analyst based in Bengaluru.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=E11D48)](https://linkedin.com/in/rakshithadh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=googlechrome&logoColor=E11D48)](https://rakshitha-doddamane.github.io/)
 [![Medium](https://img.shields.io/badge/Medium-0D1117?style=flat-square&logo=medium&logoColor=E11D48)](https://medium.com/@rkraksha)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=E11D48)](mailto:rkraksh001@gmail.com)
 
