@@ -79,9 +79,9 @@ Published on **[Medium](https://medium.com/@rkraksha)**:
 <!-- BLOG-POST-LIST:START -->
 <table>
 <tr>
+<td width="33%" align="center" valign="top"><a href="https://medium.com/codex/vulnlens-building-an-ai-assisted-web-vulnerability-scanner-and-why-i-didnt-let-ai-do-all-the-a3c01b983330"><img src="https://cdn-images-1.medium.com/max/1024/1*AKSfbkfygy7SzXUftnOvog.png" width="100%" alt="VulnLens: Building an AI-Assisted Web Vulnerability Scanner (and Why I Didn’t Let AI Do All the…"/><br/><b>VulnLens: Building an AI-Assisted Web Vulnerability Scanner (and Why I Didn’t Let AI Do All the…</b></a></td>
 <td width="33%" align="center" valign="top"><a href="https://meetcyber.net/i-built-a-score-tracker-to-study-smarter-for-comptia-security-d24f683987ab"><img src="https://cdn-images-1.medium.com/max/1024/1*RUKGY1p1eDH3DaaP03sE9A.jpeg" width="100%" alt="I Built a Score Tracker to Study Smarter for CompTIA Security+"/><br/><b>I Built a Score Tracker to Study Smarter for CompTIA Security+</b></a></td>
 <td width="33%" align="center" valign="top"><a href="https://medium.com/write-a-catalyst/i-built-a-phishing-detector-that-runs-entirely-in-your-browser-heres-how-it-works-7cc501eab23f"><img src="https://cdn-images-1.medium.com/max/1024/1*gW4wVpOV4WPaUpvHSepbiQ.jpeg" width="100%" alt="I Built a Phishing Detector That Runs Entirely in Your Browser — Here’s How It Works"/><br/><b>I Built a Phishing Detector That Runs Entirely in Your Browser — Here’s How It Works</b></a></td>
-<td width="33%" align="center" valign="top"><a href="https://meetcyber.net/symmetric-vs-asymmetric-cryptography-how-the-internet-uses-both-486c0fc822f4"><img src="https://cdn-images-1.medium.com/max/1024/1*JHXJZD0mJCSjbNAT433qWg.png" width="100%" alt="Symmetric vs. Asymmetric Cryptography: How the Internet Uses Both"/><br/><b>Symmetric vs. Asymmetric Cryptography: How the Internet Uses Both</b></a></td>
 </tr>
 </table>
 <!-- BLOG-POST-LIST:END -->
